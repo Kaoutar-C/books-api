@@ -1,3 +1,4 @@
+
 import http from 'node:http';
 import { books } from './books.js';
 
@@ -10,7 +11,7 @@ function sendJson(res, status, data) {
 }
 
 const server = http.createServer((req, res) => {
- const { method } = req;
+  const { method } = req;
   const { pathname } = new URL(req.url, 'http://localhost');
 
   if (method === 'GET' && pathname === '/books') {
